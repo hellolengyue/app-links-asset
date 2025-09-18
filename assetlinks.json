@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.myapplication",
+    "sha256_cert_fingerprints":
+    ["1A:C0:53:D2:D3:73:A3:FE:2C:07:74:48:B2:5F:8A:C1:64:FE:97:9C:95:9F:5E:DB:D5:E7:E9:22:22:C2:D6:FF"]
+  }
+}]
